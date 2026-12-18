@@ -1,25 +1,50 @@
-# Hi, I’m Boldizsár (Boldi) 👋
+# Boldizsár Nagy (Boldi)
 
-I’m a **Data Engineer at Bosch**, focused on building **reliable, scalable data pipelines** with a strong emphasis on **Python, SQL, and data architecture**. My goal is to make data systems predictable, maintainable, and easy to use for analytics and BI teams.
+**Data Engineer at Bosch · Competitive Powerlifter & Coach**
 
-## What I do
-- Design and build data workflows primarily with **Python** and **SQL**
-- Think in **architecture**: clear boundaries, clean data models, and stable interfaces
-- Improve **ETL performance**, data quality, and overall pipeline reliability
-- Automate delivery with **CI/CD (Jenkins)**, **Git**, and **Docker** on enterprise Linux environments
-- Work with **Azure** to support scalable, cloud-based data solutions
+I build data pipelines, automate business processes and develop software around problems I encounter in my professional and personal life.
 
-## What I’m learning and exploring
-I enjoy **continuous learning** and experimenting with new tools, especially where good engineering meets scalability and AI:
-- **Data engineering tools**: **Dagster**, **dbt**, **DuckDB**, **Docker**
-- **AI & agentic workflows**: **LangChain** and **LangGraph**
-- Building systems where infrastructure supports both analytics and AI use cases
+At Bosch, I work on data infrastructure and internal applications supporting engineering and business analytics. One of my projects reduced a recurring metrics calculation from **30 minutes to 5** using Python, Polars and SQL.
 
-## Outside of tech
-I’m also a **competitive powerlifting athlete and coach**. I’ve coached multiple national champions, and one of my athletes joined the **Hungarian national team**. Coaching shaped how I work: disciplined execution, long-term thinking, and turning ambitious goals into structured, step-by-step progress.
+I'm currently studying Business Informatics at Corvinus University of Budapest and will be spending the spring of 2027 at University College Dublin.
+
+## Selected projects
+
+### [Powerlifting Coaching Analytics](https://github.com/boldizsarnagy0518/coaching)
+
+A weekly training review workspace for strength coaches. Built from my own coaching experience to help identify missing training logs, effort deviations and incomplete sessions across multiple athletes.
+
+`Python` `Django` `JavaScript` `Data Visualisation`
+
+### [ContentOps](https://github.com/boldizsarnagy0518/LinkedIn-Content-Creator)
+
+A private editorial workspace for AI-assisted writing. It brings together research, draft versioning, source tracking and human approval through a single workflow.
+
+`Python` `FastAPI` `TypeScript` `Next.js` `MCP` `PostgreSQL`
+
+## Technical background
+
+| Area | Technologies |
+|---|---|
+| Data Engineering | Python, SQL, Polars, DuckDB, ETL/ELT |
+| Backend | FastAPI, Django, REST APIs |
+| Databases | SQL Server, PostgreSQL, SQLite |
+| Infrastructure | Docker, Linux, Azure, Jenkins, OpenShift |
+| Frontend | TypeScript, React, Next.js |
+| AI & Automation | MCP, LangChain, LangGraph |
+
+## Beyond engineering
+
+I compete in powerlifting and coach strength athletes. I've coached multiple national champions, and one of my athletes joined the Hungarian national team.
+
+My current competition total is **580 kg**.
+
+| Squat | Bench press | Deadlift |
+|:---:|:---:|:---:|
+| 190 kg | 160 kg | 230 kg |
+
+Coaching is also where some of my most interesting engineering problems come from.
 
 ---
 
-📫 **Contact**
-- LinkedIn: https://www.linkedin.com/in/nagy-boldizsar0518  
-- GitHub: https://github.com/boldizsarnagy0518
+[LinkedIn](https://www.linkedin.com/in/nagy-boldizsar0518)
