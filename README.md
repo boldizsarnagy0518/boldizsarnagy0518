@@ -4,51 +4,58 @@
 
 [LinkedIn](https://www.linkedin.com/in/nagy-boldizsar0518)
 
-I build data pipelines, automate business processes and develop software around problems I encounter in my professional and personal life.
+I work with data at Bosch and coach powerlifters outside of work. Both have given me plenty of reasons to build software.
 
-At Bosch, I work on data infrastructure and internal applications supporting engineering and business analytics. One of my projects reduced a recurring metrics calculation from **30 minutes to 5** using Python, Polars and SQL.
+At Bosch, I develop data pipelines, automate reporting workflows and build internal tools for engineering teams. One of my projects brought a recurring metrics calculation down from **30 minutes to 5 minutes** using Python, Polars and SQL.
 
-I'm currently studying Business Informatics at Corvinus University of Budapest and will be spending the spring of 2027 at University College Dublin.
+I'm particularly interested in data infrastructure, database internals and the engineering behind reliable, high-performance systems.
 
----
+Currently studying Business Informatics at **Corvinus University of Budapest** and heading to **University College Dublin** for the spring 2027 semester.
 
 ## Selected projects
 
-### [Powerlifting Coaching Analytics ↗](https://github.com/boldizsarnagy0518/coaching)
+### [SetPrism](https://github.com/boldizsarnagy0518/coaching) — Training analytics for strength coaches
 
-A weekly training review workspace for strength coaches. Built from my own coaching experience to help identify missing training logs, effort deviations and incomplete sessions across multiple athletes.
+A missing training log and a missed workout mean two very different things to a coach.
+
+I built SetPrism to help coaches review a week of training across multiple athletes, identify deviations from prescribed effort and trace each finding back to the original training records.
+
+The interactive demo uses 2,400 prescribed sets across eight weeks of synthetic training data.
 
 `Python` `Django` `JavaScript` `Data Visualisation`
 
-### [ContentOps ↗](https://github.com/boldizsarnagy0518/LinkedIn-Content-Creator)
+[Source code](https://github.com/boldizsarnagy0518/coaching) · [Visual walkthrough](https://github.com/boldizsarnagy0518/coaching/blob/main/docs/visual-review.md)
 
-A private editorial workspace for AI-assisted writing. It brings together research, draft versioning, source tracking and human approval through a single workflow.
+### [ContentOps](https://github.com/boldizsarnagy0518/LinkedIn-Content-Creator) — AI-assisted editorial workspace
+
+I wanted a way to work with AI assistants without losing track of sources, revisions and editorial decisions.
+
+ContentOps connects external AI assistants through MCP, maintains immutable draft versions and ties human approval to the exact text being reviewed. Changing a single word requires a new approval.
 
 `Python` `FastAPI` `TypeScript` `Next.js` `MCP` `PostgreSQL`
 
----
+[Source code](https://github.com/boldizsarnagy0518/LinkedIn-Content-Creator)
 
 ## Technical background
 
 | Area | Technologies |
 |---|---|
-| **Data Engineering** | Python, SQL, Polars, DuckDB, ETL/ELT |
-| **Backend** | FastAPI, Django, REST APIs |
+| **Languages** | Python, SQL, TypeScript, JavaScript |
+| **Data Engineering** | Polars, DuckDB, Pandas, ETL/ELT |
 | **Databases** | SQL Server, PostgreSQL, SQLite |
-| **Infrastructure** | Docker, Linux, Azure, Jenkins, OpenShift |
-| **Frontend** | TypeScript, React, Next.js |
+| **Backend** | FastAPI, Django, REST APIs |
+| **Infrastructure** | Docker, Linux, Azure, OpenShift, Jenkins |
+| **Frontend** | React, Next.js |
 | **AI & Automation** | MCP, LangChain, LangGraph |
-
----
 
 ## Beyond engineering
 
-I compete in powerlifting and coach strength athletes. I've coached multiple national champions, and one of my athletes joined the **Hungarian national team**.
+I'm a competitive powerlifter and strength coach. I've coached multiple national champions, and one of my athletes joined the **Hungarian national team**.
 
-My current competition total is **580 kg**.
+My competition bests:
 
 | Squat | Bench Press | Deadlift | Total |
 |:---:|:---:|:---:|:---:|
 | 190 kg | 160 kg | 230 kg | **580 kg** |
 
-Coaching is also where some of my most interesting engineering problems come from.
+Some of my favourite engineering problems started in a spreadsheet at the gym.
