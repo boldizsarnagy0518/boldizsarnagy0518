@@ -10,7 +10,7 @@ At Bosch, I develop data pipelines, automate reporting workflows and build inter
 
 I'm particularly interested in data infrastructure, database internals, stream processing and the engineering behind reliable data systems.
 
-I'm studying Business Informatics at **Corvinus University of Budapest** and will spend the spring 2027 semester at **University College Dublin**.
+I'm studying Business Informatics at **Corvinus University of Budapest** and am spending the spring 2027 semester at **University College Dublin**.
 
 ## Selected projects
 
